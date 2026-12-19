@@ -1,0 +1,11 @@
+{
+  "name": "الربيع الذهبي - حسابات الزبائن",
+  "short_name": "الربيع الذهبي",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f4f6f2",
+  "theme_color": "#174b32",
+  "lang": "ar",
+  "dir": "rtl",
+  "icons": []
+}
