@@ -9,23 +9,23 @@
 <header><div class="brand"><img src="logo.png" alt="لوجو الربيع الذهبي"><div><h1>الربيع الذهبي</h1><p>دفتر حسابات الزبائن</p></div></div></header>
 <main>
 <section class="panel" id="loginPanel">
-<h2>تسجيل الدخول</h2>
-<p class="hint">سجّل الدخول برقم موبايلك. هنرسل لك كود تحقق برسالة SMS.</p>
-<div id="phoneStep"><input id="phoneInput" inputmode="tel" placeholder="رقم الموبايل بصيغة دولية مثل +201xxxxxxxxx"><button id="sendCodeBtn">إرسال كود التحقق</button></div>
-<div id="codeStep" class="hidden"><input id="codeInput" inputmode="numeric" autocomplete="one-time-code" placeholder="اكتب كود SMS"><button id="verifyCodeBtn">تأكيد الكود</button><button id="backPhoneBtn" class="secondary">تغيير الرقم</button></div>
-<div id="recaptcha-container"></div><p id="authStatus" class="hint" aria-live="polite"></p>
+<h2>تسجيل الدخول</h2><p class="hint">سجّل الدخول بالبريد الإلكتروني وكلمة المرور الخاصة بك.</p>
+<div id="emailStep">
+<input id="emailInput" type="email" inputmode="email" autocomplete="username" placeholder="البريد الإلكتروني">
+<input id="passwordInput" type="password" autocomplete="current-password" placeholder="كلمة المرور">
+<button id="loginBtn">تسجيل الدخول</button>
+</div>
+<p id="authStatus" class="hint" aria-live="polite"></p>
 </section>
 <div id="appArea" class="hidden">
 <section class="panel heading"><div><strong id="signedInAs"></strong><p class="hint">بياناتك محفوظة في حسابك السحابي.</p></div><button id="signOutBtn" class="secondary">تسجيل الخروج</button></section>
 <section class="stats"><article><small>إجمالي المديونيات القائمة</small><strong id="totalDebt">0.00 ج.م</strong></article><article><small>عدد الزبائن</small><strong id="customerCount">0</strong></article></section>
 <section class="panel"><h2>إضافة زبون</h2><div class="formrow"><input id="newName" placeholder="اسم الزبون"><input id="newPhone" inputmode="tel" placeholder="رقم الموبايل (اختياري)"><button id="addCustomer">إضافة</button></div></section>
-<section class="panel"><h2>تسجيل بالصوت</h2><p class="hint">اختار الزبون ثم اضغط الميكروفون وقل: «أحمد عليه ٥٠٠ جنيه» أو «أحمد دفع ٢٠٠ جنيه».</p>
-<select id="voiceCustomer"><option value="">اختار الزبون</option></select><button class="mic" id="micBtn">🎙️ اضغط وتكلم</button><p id="voiceStatus" class="hint" aria-live="polite">التسجيل الصوتي يحتاج متصفح Chrome وإذن الميكروفون.</p>
-<div id="review" class="review hidden"><p id="reviewText"></p><button id="confirmTx">تأكيد العملية</button><button id="cancelTx" class="secondary">إلغاء</button></div>
-</section>
+<section class="panel"><h2>تسجيل بالصوت</h2><p class="hint">اختار الزبون ثم اضغط الميكروفون وقل: «أحمد عليه ٥٠٠ جنيه» أو «أحمد دفع ٢٠٠ جنيه».</p><select id="voiceCustomer"><option value="">اختار الزبون</option></select><button class="mic" id="micBtn">🎙️ اضغط وتكلم</button><p id="voiceStatus" class="hint" aria-live="polite">التسجيل الصوتي يحتاج متصفح Chrome وإذن الميكروفون.</p><div id="review" class="review hidden"><p id="reviewText"></p><button id="confirmTx">تأكيد العملية</button><button id="cancelTx" class="secondary">إلغاء</button></div></section>
 <section class="panel"><div class="heading"><h2>الزبائن</h2><input id="search" placeholder="ابحث عن زبون..."></div><div id="customers"></div></section>
 <section class="panel hidden" id="statement"><div class="heading"><h2 id="statementTitle">كشف الحساب</h2><button class="secondary" id="printBtn">طباعة / PDF</button></div><div id="statementBody"></div></section>
 </div>
-</main><footer>الربيع الذهبي • نسخة مرتبطة بالسحابة قيد الإعداد والاختبار</footer>
+</main>
+<footer>الربيع الذهبي • دفتر حسابات الزبائن</footer>
 <script type="module" src="app.js"></script>
 </body></html>
